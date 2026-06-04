@@ -1,21 +1,33 @@
 using FightingGame.Core;
 using FightingGame.Game;
-using FightingGame.Graphics;
-using FightingGame.Platform.Desktop;
+using kruGL.OpenGL;
+using kruGL.Platform;
+using kruGL.Platform.Glfw;
 
-var renderDevice = new ConsoleRenderDevice();
 var simulation = new BootstrapSimulation();
+var tickCounter = 0;
 
-for (var tick = 1; tick <= 3; tick++)
+using var window = new KruWindow(
+    new WindowSettings
+    {
+        Title = "FightingGame Desktop",
+        Width = 1280,
+        Height = 720
+    },
+    settings => new GlfwWindowPlatform(settings));
+
+window.Render += _ =>
 {
-    var gameTime = new GameTime(tick, GameTime.FixedDeltaSeconds);
-    simulation.Tick(gameTime);
+    if (window.Gl is null)
+    {
+        return;
+    }
 
-    renderDevice.BeginFrame(ColorRgba.CornflowerBlue);
-    renderDevice.DrawRect(new Vector2f(16, 16), new Size2f(64, 64), ColorRgba.White);
-    renderDevice.EndFrame();
+    tickCounter++;
+    simulation.Tick(new GameTime(tickCounter, GameTime.FixedDeltaSeconds));
 
-    Console.WriteLine($"Simulation tick: {simulation.TickCount}");
-    Console.WriteLine();
-    Thread.Sleep(150);
-}
+    window.Gl.ClearColor(0.07f, 0.09f, 0.14f, 1.0f);
+    window.Gl.Clear(GlClearMask.ColorBufferBit);
+};
+
+window.Run();

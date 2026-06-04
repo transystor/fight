@@ -4,6 +4,9 @@
     <ProjectReference Include="..\FightingGame.Core\FightingGame.Core.csproj" />
     <ProjectReference Include="..\FightingGame.Graphics\FightingGame.Graphics.csproj" />
     <ProjectReference Include="..\FightingGame.Game\FightingGame.Game.csproj" />
+    <ProjectReference Include="..\..\kruGL\kruGL.OpenGL\kruGL.OpenGL.csproj" />
+    <ProjectReference Include="..\..\kruGL\kruGL.Platform\kruGL.Platform.csproj" />
+    <ProjectReference Include="..\..\kruGL\kruGL.Platform.Glfw\kruGL.Platform.Glfw.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
