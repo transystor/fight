@@ -4,9 +4,18 @@
     <ProjectReference Include="..\FightingGame.Core\FightingGame.Core.csproj" />
     <ProjectReference Include="..\FightingGame.Graphics\FightingGame.Graphics.csproj" />
     <ProjectReference Include="..\FightingGame.Game\FightingGame.Game.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(UseLocalKruGL)' == 'true'">
     <ProjectReference Include="..\..\kruGL\kruGL.OpenGL\kruGL.OpenGL.csproj" />
     <ProjectReference Include="..\..\kruGL\kruGL.Platform\kruGL.Platform.csproj" />
     <ProjectReference Include="..\..\kruGL\kruGL.Platform.Glfw\kruGL.Platform.Glfw.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(UseLocalKruGL)' != 'true'">
+    <PackageReference Include="kruGL.OpenGL" Version="0.1.0-alpha.1" />
+    <PackageReference Include="kruGL.Platform" Version="0.1.0-alpha.1" />
+    <PackageReference Include="kruGL.Platform.Glfw" Version="0.1.0-alpha.1" />
   </ItemGroup>
 
   <PropertyGroup>
