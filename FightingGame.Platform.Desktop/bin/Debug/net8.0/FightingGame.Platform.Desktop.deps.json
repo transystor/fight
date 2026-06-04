@@ -1,0 +1,73 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "FightingGame.Platform.Desktop/1.0.0": {
+        "dependencies": {
+          "FightingGame.Core": "1.0.0",
+          "FightingGame.Game": "1.0.0",
+          "FightingGame.Graphics": "1.0.0"
+        },
+        "runtime": {
+          "FightingGame.Platform.Desktop.dll": {}
+        }
+      },
+      "FightingGame.Content/1.0.0": {
+        "runtime": {
+          "FightingGame.Content.dll": {}
+        }
+      },
+      "FightingGame.Core/1.0.0": {
+        "runtime": {
+          "FightingGame.Core.dll": {}
+        }
+      },
+      "FightingGame.Game/1.0.0": {
+        "dependencies": {
+          "FightingGame.Content": "1.0.0",
+          "FightingGame.Core": "1.0.0",
+          "FightingGame.Graphics": "1.0.0"
+        },
+        "runtime": {
+          "FightingGame.Game.dll": {}
+        }
+      },
+      "FightingGame.Graphics/1.0.0": {
+        "runtime": {
+          "FightingGame.Graphics.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FightingGame.Platform.Desktop/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FightingGame.Content/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FightingGame.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FightingGame.Game/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FightingGame.Graphics/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

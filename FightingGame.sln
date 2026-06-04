@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FightingGame.Core", "FightingGame.Core\FightingGame.Core.csproj", "{83990B8A-A7E9-4111-802E-CD12A4B35CA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FightingGame.Graphics", "FightingGame.Graphics\FightingGame.Graphics.csproj", "{409D8329-40E4-4668-83DA-3167185E29B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FightingGame.Content", "FightingGame.Content\FightingGame.Content.csproj", "{4D15F87F-C162-4F6F-851B-634CD37AC479}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FightingGame.Game", "FightingGame.Game\FightingGame.Game.csproj", "{99DBFA11-46E5-4A8E-8A0B-8398A84B9BE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FightingGame.Platform.Desktop", "FightingGame.Platform.Desktop\FightingGame.Platform.Desktop.csproj", "{DD09828D-2C51-4231-8221-474A2BE33BFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{83990B8A-A7E9-4111-802E-CD12A4B35CA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83990B8A-A7E9-4111-802E-CD12A4B35CA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83990B8A-A7E9-4111-802E-CD12A4B35CA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83990B8A-A7E9-4111-802E-CD12A4B35CA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{409D8329-40E4-4668-83DA-3167185E29B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{409D8329-40E4-4668-83DA-3167185E29B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{409D8329-40E4-4668-83DA-3167185E29B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{409D8329-40E4-4668-83DA-3167185E29B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D15F87F-C162-4F6F-851B-634CD37AC479}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D15F87F-C162-4F6F-851B-634CD37AC479}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D15F87F-C162-4F6F-851B-634CD37AC479}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D15F87F-C162-4F6F-851B-634CD37AC479}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99DBFA11-46E5-4A8E-8A0B-8398A84B9BE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99DBFA11-46E5-4A8E-8A0B-8398A84B9BE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99DBFA11-46E5-4A8E-8A0B-8398A84B9BE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99DBFA11-46E5-4A8E-8A0B-8398A84B9BE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DD09828D-2C51-4231-8221-474A2BE33BFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD09828D-2C51-4231-8221-474A2BE33BFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD09828D-2C51-4231-8221-474A2BE33BFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD09828D-2C51-4231-8221-474A2BE33BFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

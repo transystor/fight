@@ -1,0 +1,11 @@
+/root/.openclaw/workspace/fight/FightingGame.Graphics/bin/Debug/net8.0/FightingGame.Graphics.deps.json
+/root/.openclaw/workspace/fight/FightingGame.Graphics/bin/Debug/net8.0/FightingGame.Graphics.dll
+/root/.openclaw/workspace/fight/FightingGame.Graphics/bin/Debug/net8.0/FightingGame.Graphics.pdb
+/root/.openclaw/workspace/fight/FightingGame.Graphics/obj/Debug/net8.0/FightingGame.Graphics.GeneratedMSBuildEditorConfig.editorconfig
+/root/.openclaw/workspace/fight/FightingGame.Graphics/obj/Debug/net8.0/FightingGame.Graphics.AssemblyInfoInputs.cache
+/root/.openclaw/workspace/fight/FightingGame.Graphics/obj/Debug/net8.0/FightingGame.Graphics.AssemblyInfo.cs
+/root/.openclaw/workspace/fight/FightingGame.Graphics/obj/Debug/net8.0/FightingGame.Graphics.csproj.CoreCompileInputs.cache
+/root/.openclaw/workspace/fight/FightingGame.Graphics/obj/Debug/net8.0/FightingGame.Graphics.dll
+/root/.openclaw/workspace/fight/FightingGame.Graphics/obj/Debug/net8.0/refint/FightingGame.Graphics.dll
+/root/.openclaw/workspace/fight/FightingGame.Graphics/obj/Debug/net8.0/FightingGame.Graphics.pdb
+/root/.openclaw/workspace/fight/FightingGame.Graphics/obj/Debug/net8.0/ref/FightingGame.Graphics.dll
